@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    font-family: Arial, sans-serif;
+}
+
+.calculadora {
+    background: #1e1e2f;
+    width: 380px;
+    height: 520px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+}
+
+#display {
+    height: 60px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 15px;
+    background: #2d2d44;
+    color: #fff;
+}
+
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    padding: 18px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #3a3a5a;
+    color: white;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    background: #5757a1;
+}
+
+.operador {
+    background: #ff9500;
+}
+
+.operador:hover {
+    background: #ffb347;
+}
+
+.igual {
+    grid-column: span 4;
+    background: #00c853;
+}
+
+.igual:hover {
+    background: #00e676;
+}
+
+.historico {
+    margin-top: 15px;
+    flex: 1;
+    overflow-y: auto;
+    color: white;
+    font-size: 14px;
+}
